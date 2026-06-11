@@ -24,9 +24,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		6A210DA72F94B45300D1E63C /* firstapple.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = firstapple.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		6A210DB62F94B45500D1E63C /* firstappleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = firstappleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		6A210DC02F94B45500D1E63C /* firstappleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = firstappleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A210DA72F94B45300D1E63C /* NoteApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NoteApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A210DB62F94B45500D1E63C /* NoteAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NoteAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A210DC02F94B45500D1E63C /* NoteAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NoteAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -85,9 +85,9 @@
 		6A210DA82F94B45300D1E63C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				6A210DA72F94B45300D1E63C /* firstapple.app */,
-				6A210DB62F94B45500D1E63C /* firstappleTests.xctest */,
-				6A210DC02F94B45500D1E63C /* firstappleUITests.xctest */,
+				6A210DA72F94B45300D1E63C /* NoteApp.app */,
+				6A210DB62F94B45500D1E63C /* NoteAppTests.xctest */,
+				6A210DC02F94B45500D1E63C /* NoteAppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		6A210DA62F94B45300D1E63C /* firstapple */ = {
+		6A210DA62F94B45300D1E63C /* NoteApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6A210DCA2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "firstapple" */;
+			buildConfigurationList = 6A210DCA2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "NoteApp" */;
 			buildPhases = (
 				6A210DA32F94B45300D1E63C /* Sources */,
 				6A210DA42F94B45300D1E63C /* Frameworks */,
@@ -110,16 +110,16 @@
 			fileSystemSynchronizedGroups = (
 				6A210DA92F94B45300D1E63C /* firstapple */,
 			);
-			name = firstapple;
+			name = NoteApp;
 			packageProductDependencies = (
 			);
 			productName = firstapple;
-			productReference = 6A210DA72F94B45300D1E63C /* firstapple.app */;
+			productReference = 6A210DA72F94B45300D1E63C /* NoteApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		6A210DB52F94B45500D1E63C /* firstappleTests */ = {
+		6A210DB52F94B45500D1E63C /* NoteAppTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6A210DCD2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "firstappleTests" */;
+			buildConfigurationList = 6A210DCD2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "NoteAppTests" */;
 			buildPhases = (
 				6A210DB22F94B45500D1E63C /* Sources */,
 				6A210DB32F94B45500D1E63C /* Frameworks */,
@@ -133,16 +133,16 @@
 			fileSystemSynchronizedGroups = (
 				6A210DB92F94B45500D1E63C /* firstappleTests */,
 			);
-			name = firstappleTests;
+			name = NoteAppTests;
 			packageProductDependencies = (
 			);
 			productName = firstappleTests;
-			productReference = 6A210DB62F94B45500D1E63C /* firstappleTests.xctest */;
+			productReference = 6A210DB62F94B45500D1E63C /* NoteAppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		6A210DBF2F94B45500D1E63C /* firstappleUITests */ = {
+		6A210DBF2F94B45500D1E63C /* NoteAppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6A210DD02F94B45500D1E63C /* Build configuration list for PBXNativeTarget "firstappleUITests" */;
+			buildConfigurationList = 6A210DD02F94B45500D1E63C /* Build configuration list for PBXNativeTarget "NoteAppUITests" */;
 			buildPhases = (
 				6A210DBC2F94B45500D1E63C /* Sources */,
 				6A210DBD2F94B45500D1E63C /* Frameworks */,
@@ -156,11 +156,11 @@
 			fileSystemSynchronizedGroups = (
 				6A210DC32F94B45500D1E63C /* firstappleUITests */,
 			);
-			name = firstappleUITests;
+			name = NoteAppUITests;
 			packageProductDependencies = (
 			);
 			productName = firstappleUITests;
-			productReference = 6A210DC02F94B45500D1E63C /* firstappleUITests.xctest */;
+			productReference = 6A210DC02F94B45500D1E63C /* NoteAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				6A210DA62F94B45300D1E63C /* firstapple */,
-				6A210DB52F94B45500D1E63C /* firstappleTests */,
-				6A210DBF2F94B45500D1E63C /* firstappleUITests */,
+				6A210DA62F94B45300D1E63C /* NoteApp */,
+				6A210DB52F94B45500D1E63C /* NoteAppTests */,
+				6A210DBF2F94B45500D1E63C /* NoteAppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		6A210DB82F94B45500D1E63C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 6A210DA62F94B45300D1E63C /* firstapple */;
+			target = 6A210DA62F94B45300D1E63C /* NoteApp */;
 			targetProxy = 6A210DB72F94B45500D1E63C /* PBXContainerItemProxy */;
 		};
 		6A210DC22F94B45500D1E63C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 6A210DA62F94B45300D1E63C /* firstapple */;
+			target = 6A210DA62F94B45300D1E63C /* NoteApp */;
 			targetProxy = 6A210DC12F94B45500D1E63C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -577,7 +577,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6A210DCA2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "firstapple" */ = {
+		6A210DCA2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "NoteApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6A210DCB2F94B45500D1E63C /* Debug */,
@@ -586,7 +586,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6A210DCD2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "firstappleTests" */ = {
+		6A210DCD2F94B45500D1E63C /* Build configuration list for PBXNativeTarget "NoteAppTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6A210DCE2F94B45500D1E63C /* Debug */,
@@ -595,7 +595,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6A210DD02F94B45500D1E63C /* Build configuration list for PBXNativeTarget "firstappleUITests" */ = {
+		6A210DD02F94B45500D1E63C /* Build configuration list for PBXNativeTarget "NoteAppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6A210DD12F94B45500D1E63C /* Debug */,
