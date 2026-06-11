@@ -5,28 +5,17 @@
 //  Created by Aslı Arslan on 19/4/26.
 //
 
+
 import SwiftUI
-import SwiftData
 
 @main
 struct firstappleApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+    @StateObject private var store = TaskStore()
 
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(store)
         }
-        .modelContainer(sharedModelContainer)
     }
 }
